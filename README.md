@@ -1,6 +1,6 @@
 # Hi, I'm Sidse Borch Mogensen
 
-I am a **Computer Science/Datamatiker student** (4th semester) at Business Academy Aarhus. I am a structured developer with a focus on building logical and reliable backend solutions and system integrations.
+I am a **Computer Science/Datamatiker student** (5th and final semester) at Business Academy Aarhus. I am a structured developer with a focus on building logical and reliable backend solutions and system integrations.
 
 ### Technical Skills
 * **Languages:** C#, Java, SQL, JavaScript, Python, HTML5/CSS3.
